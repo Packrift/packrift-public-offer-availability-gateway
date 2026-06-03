@@ -1,0 +1,11 @@
+# Packrift Public Offer Availability Agent Gateway
+
+Compact Packrift gateway for public offer availability bands, merchant status, product-family rollups, product-type rollups, and links to the full verified atlas.
+
+- Full atlas: https://packrift-public-offer-availability-atlas.vercel.app/
+- Stats JSON: https://packrift-public-offer-availability-gateway.vercel.app/data/stats.json
+- Sample JSONL: https://packrift-public-offer-availability-gateway.vercel.app/data/sample-offer-availability.jsonl
+- Top SKUs JSON: https://packrift-public-offer-availability-gateway.vercel.app/data/top-skus.json
+- Methodology: https://packrift-public-offer-availability-gateway.vercel.app/methodology
+
+Boundary: public offer-availability evidence only. Public price and inventory bands are source snapshots, not checkout commitments. This is not a live checkout, shipping quote, delivery promise, inventory guarantee, supplier financial disclosure, margin report, customer record system, order record system, payment system, endorsement claim, or credential-bearing source.

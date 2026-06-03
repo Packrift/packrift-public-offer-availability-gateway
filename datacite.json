@@ -1,0 +1,17 @@
+{
+  "creators": [
+    {
+      "name": "Packrift LLC"
+    }
+  ],
+  "publicationYear": 2026,
+  "titles": [
+    {
+      "title": "Packrift Public Offer Availability Agent Gateway"
+    }
+  ],
+  "types": {
+    "resourceTypeGeneral": "Dataset"
+  },
+  "url": "https://packrift-public-offer-availability-gateway.vercel.app/"
+}

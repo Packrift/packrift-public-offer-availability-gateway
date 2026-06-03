@@ -1,0 +1,94 @@
+{
+  "full_atlas": "https://packrift-public-offer-availability-atlas.vercel.app/",
+  "gateway_sitemap_url_count": 58,
+  "generated_at": "2026-06-03T05:30:45Z",
+  "host": "packrift-public-offer-availability-gateway.vercel.app",
+  "rollups": {
+    "availability": {
+      "IN_STOCK": 4854
+    },
+    "dimension_statuses": {
+      "catalog_spec_readback": 2200,
+      "metafield": 2608,
+      "not_required": 32,
+      "title_catalog_spec_readback": 14
+    },
+    "families": {
+      "boxes": 1337,
+      "labels": 802,
+      "mailers": 965,
+      "other": 55,
+      "packaging_tools": 1,
+      "packing_list_envelopes": 98,
+      "poly_bags": 833,
+      "shrink_film": 6,
+      "strapping": 112,
+      "stretch_film": 38,
+      "tags": 45,
+      "tape": 374,
+      "void_fill": 188
+    },
+    "image_statuses": {
+      "ok": 22,
+      "single_image": 4832
+    },
+    "inventory_bands": {
+      "100-to-499": 3599,
+      "25-to-99": 2,
+      "500-plus": 1253
+    },
+    "merchant_statuses": {
+      "active": 4853,
+      "disapproved": 1
+    },
+    "price_bands": {
+      "10-to-24": 729,
+      "100-to-249": 880,
+      "25-to-49": 1369,
+      "250-plus": 105,
+      "50-to-99": 1662,
+      "under-10": 109
+    },
+    "product_types": {
+      "Adhesives & Glue": 9,
+      "Bags - Poly": 838,
+      "Bins, Shelving & Storage": 186,
+      "Boxes - Corrugated": 1154,
+      "Boxes - Mailers": 634,
+      "Bubble, Foam & Cushioning": 100,
+      "Cable Ties": 2,
+      "Chipboard Cartons": 105,
+      "Cold Packs": 23,
+      "Edge Protectors": 62,
+      "Envelopes & Mailers": 252,
+      "Facilities Maintenance": 1,
+      "Labels": 341,
+      "Mailing Tubes": 131,
+      "Material Handling": 5,
+      "Packing List Envelopes": 98,
+      "Papers, Newsprint & Tissue": 153,
+      "Shrink Film": 12,
+      "Strapping": 23,
+      "Stretch Film": 37,
+      "Tags": 284,
+      "Tape": 400,
+      "Tape Dispensers": 1,
+      "Warehouse Supplies": 3
+    }
+  },
+  "site": "https://packrift-public-offer-availability-gateway.vercel.app",
+  "source": "Packrift public offer availability atlas snapshot",
+  "title": "Packrift Public Offer Availability Agent Gateway",
+  "upstream_family_count": 13,
+  "upstream_inventory_band_count": 3,
+  "upstream_merchant_status_count": 2,
+  "upstream_price_band_count": 6,
+  "upstream_product_type_count": 24,
+  "upstream_quality_boundaries": [
+    "No supplier cost, margin, customer, cart, order, freight quote, or private feed data.",
+    "Public prices and inventory are source snapshots, not checkout commitments.",
+    "Only AI_APPROVE and IN_STOCK public catalog graph rows are included."
+  ],
+  "upstream_sitemap_url_count": 4923,
+  "upstream_sku_count": 4854
+}

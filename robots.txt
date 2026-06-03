@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://packrift-public-offer-availability-gateway.vercel.app/sitemap.xml

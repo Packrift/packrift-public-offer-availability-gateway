@@ -1,0 +1,23 @@
+{
+  "description": "Compact public Packrift offer availability gateway.",
+  "homepage": "https://packrift-public-offer-availability-gateway.vercel.app/",
+  "name": "packrift-public-offer-availability-gateway",
+  "resources": [
+    {
+      "format": "json",
+      "name": "stats",
+      "path": "data/stats.json"
+    },
+    {
+      "format": "jsonl",
+      "name": "sample-offer-availability",
+      "path": "data/sample-offer-availability.jsonl"
+    },
+    {
+      "format": "json",
+      "name": "top-skus",
+      "path": "data/top-skus.json"
+    }
+  ],
+  "title": "Packrift Public Offer Availability Agent Gateway"
+}

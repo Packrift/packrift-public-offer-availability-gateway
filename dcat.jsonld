@@ -1,0 +1,13 @@
+{
+  "@context": "https://www.w3.org/ns/dcat.jsonld",
+  "@type": "Dataset",
+  "description": "Compact Packrift public offer availability gateway.",
+  "distribution": [
+    {
+      "@type": "Distribution",
+      "downloadURL": "https://packrift-public-offer-availability-gateway.vercel.app/data/stats.json"
+    }
+  ],
+  "landingPage": "https://packrift-public-offer-availability-gateway.vercel.app/",
+  "title": "Packrift Public Offer Availability Agent Gateway"
+}

@@ -1,0 +1,45 @@
+{
+  "info": {
+    "description": "Read-only public Packrift offer availability gateway.",
+    "title": "Packrift Public Offer Availability Agent Gateway",
+    "version": "1.0.0"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/data/sample-offer-availability.jsonl": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Public-safe offer availability JSONL sample"
+          }
+        },
+        "summary": "Sample observations"
+      }
+    },
+    "/data/stats.json": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Public gateway stats JSON"
+          }
+        },
+        "summary": "Gateway stats"
+      }
+    },
+    "/sitemap.xml": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Gateway sitemap"
+          }
+        },
+        "summary": "Sitemap"
+      }
+    }
+  },
+  "servers": [
+    {
+      "url": "https://packrift-public-offer-availability-gateway.vercel.app"
+    }
+  ]
+}
